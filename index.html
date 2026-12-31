@@ -92,6 +92,25 @@ a { color: var(--azul); }
 .pilar h3 { margin: 0 0 .4rem; font-size: 1.2rem; }
 .pilar p { margin: 0; color: var(--texto-suave); }
 
+/* O livro */
+.livro { background: var(--cartao); border: 1px solid var(--borda); border-top: 6px solid var(--dourado);
+         border-radius: 14px; padding: 1.8rem; }
+.livro-conteudo { display: grid; grid-template-columns: 220px 1fr; gap: 1.8rem; align-items: start; }
+.livro-capa img { width: 100%; border-radius: 6px; box-shadow: 0 4px 14px rgba(0,0,0,.25); }
+.livro-texto h3 { margin: 0; font-size: 1.7rem; }
+.livro-texto .lema-livro { font-family: "Source Serif 4", Georgia, serif; font-style: italic;
+                            color: var(--texto-suave); margin: .3rem 0 1rem; }
+.livro-texto .autor { color: var(--texto-suave); font-weight: 600; margin: 0 0 1rem; }
+.livro-texto .desc { margin: 0 0 1rem; }
+.livro-texto ul { padding-left: 0; list-style: none; margin: 0 0 1rem; }
+.livro-texto li { padding-left: 1.6rem; position: relative; margin: .45rem 0; }
+.livro-texto li::before { content: "✓"; position: absolute; left: 0; color: var(--dourado); font-weight: 700; }
+.livro-formatos { font-size: .95rem; color: var(--texto-suave); margin: 0 0 .6rem; }
+@media (max-width: 760px) {
+  .livro-conteudo { grid-template-columns: 1fr; }
+  .livro-capa { max-width: 220px; margin: 0 auto; }
+}
+
 /* Avisos */
 .aviso { background: var(--azul-claro); border-left: 6px solid var(--azul); border-radius: 10px;
          padding: 1rem 1.2rem; margin: 3rem 0 0; }
@@ -209,6 +228,31 @@ a { color: var(--azul); }
       <div class="pilar">
         <h3>O método do Talmud</h3>
         <p>Perguntar, distinguir e examinar cada lado antes de concluir.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao">
+    <h2>O livro</h2>
+    <div class="livro">
+      <div class="livro-conteudo">
+        <div class="livro-capa">
+          <img src="capa-livro.svg" alt="Capa do livro O Método do Talmud, de Moishe Marcel Paim">
+        </div>
+        <div class="livro-texto">
+          <h3>O Método do Talmud</h3>
+          <p class="lema-livro">A arte do questionamento e da criatividade — o raciocínio que antecede, e supera, a Inteligência Artificial.</p>
+          <p class="autor">Moishe Marcel Paim</p>
+          <p class="desc">36 capítulos sobre o método milenar que está na base do Mentor e do Parceiro: como o Talmud ensina a questionar com rigor, distinguir o essencial do acessório e chegar a conclusões que resistem ao tempo. Mais de 500 páginas de raciocínio que nenhuma IA substituirá.</p>
+          <ul>
+            <li>Paralelos entre o método talmúdico e o pensamento científico moderno</li>
+            <li>Filosofia Chassídica e as Sefirot como ferramentas de análise</li>
+            <li>Capítulos sobre educação, liderança e organização</li>
+            <li>Disponível em <strong>português</strong> e <strong>inglês</strong></li>
+          </ul>
+          <p class="livro-formatos">Formatos incluídos na compra: <strong>e-book (EPUB)</strong> e <strong>PDF</strong></p>
+          <p class="nota-acesso">Em preparação. Volte em breve.</p>
+        </div>
       </div>
     </div>
   </section>
